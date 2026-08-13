@@ -5,7 +5,7 @@ export default defineConfig({
   testDir: './tests',
 
   use: {
-    headless: false,
+    headless: true,
     screenshot: 'only-on-failure'
   },
 
